@@ -1,0 +1,20 @@
+{
+  "name": "cleanframe_engine",
+  "package": "cleanframe-engine",
+  "version": "1.0.0",
+  "title": "مكتبة cleanframe_engine — مكتبة cleanframe للغة APL للغة APL",
+  "description": "مكتبة cleanframe للغة APL. كلمات عربية للغة APL تلف حزمة cleanframe.",
+  "entry": "cleanframe_engine_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cleanframe-engine"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cleanframe_engine"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cleanframe_engine"
+}
